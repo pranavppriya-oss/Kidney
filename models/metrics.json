@@ -1,0 +1,333 @@
+{
+  "best_model": "Logistic Regression",
+  "split": {
+    "train_rows": 320,
+    "test_rows": 80,
+    "cv_folds": 5,
+    "random_state": 42
+  },
+  "models": [
+    {
+      "model": "Logistic Regression",
+      "accuracy": 0.9875,
+      "precision": 1.0,
+      "recall": 0.98,
+      "f1_score": 0.9899,
+      "roc_auc": 1.0,
+      "cv_accuracy_mean": 0.9938,
+      "cv_precision_mean": 0.9951,
+      "cv_recall_mean": 0.995,
+      "cv_f1_mean": 0.995,
+      "cv_f1_std": 0.0061,
+      "cv_roc_auc_mean": 1.0,
+      "confusion_matrix": [
+        [
+          30,
+          0
+        ],
+        [
+          1,
+          49
+        ]
+      ]
+    },
+    {
+      "model": "Random Forest",
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "roc_auc": 1.0,
+      "cv_accuracy_mean": 0.9906,
+      "cv_precision_mean": 0.9902,
+      "cv_recall_mean": 0.995,
+      "cv_f1_mean": 0.9925,
+      "cv_f1_std": 0.0061,
+      "cv_roc_auc_mean": 0.999,
+      "confusion_matrix": [
+        [
+          30,
+          0
+        ],
+        [
+          0,
+          50
+        ]
+      ]
+    },
+    {
+      "model": "Decision Tree",
+      "accuracy": 0.9625,
+      "precision": 0.9796,
+      "recall": 0.96,
+      "f1_score": 0.9697,
+      "roc_auc": 0.9727,
+      "cv_accuracy_mean": 0.9531,
+      "cv_precision_mean": 0.9753,
+      "cv_recall_mean": 0.95,
+      "cv_f1_mean": 0.9621,
+      "cv_f1_std": 0.0137,
+      "cv_roc_auc_mean": 0.9691,
+      "confusion_matrix": [
+        [
+          29,
+          1
+        ],
+        [
+          2,
+          48
+        ]
+      ]
+    }
+  ],
+  "feature_importances": {
+    "age": 0.006428,
+    "bp": 0.029278,
+    "sg": 0.096481,
+    "al": 0.061393,
+    "su": 0.041384,
+    "bgr": 0.038804,
+    "bu": 0.024495,
+    "sc": 0.051315,
+    "sod": 0.016978,
+    "pot": 0.006307,
+    "hemo": 0.095582,
+    "pcv": 0.077115,
+    "wc": 0.003392,
+    "rc": 0.049665,
+    "rbc": 0.037971,
+    "pc": 0.028401,
+    "pcc": 0.006074,
+    "ba": 0.002013,
+    "htn": 0.095267,
+    "dm": 0.091223,
+    "cad": 0.001042,
+    "appet": 0.082661,
+    "pe": 0.035376,
+    "ane": 0.021354
+  },
+  "dataset_summary": {
+    "total_rows": 400,
+    "total_features": 24,
+    "ckd_count": 250,
+    "notckd_count": 150,
+    "missing_counts": {
+      "age": 9,
+      "bp": 12,
+      "sg": 47,
+      "al": 46,
+      "su": 49,
+      "bgr": 44,
+      "bu": 19,
+      "sc": 17,
+      "sod": 87,
+      "pot": 88,
+      "hemo": 52,
+      "pcv": 71,
+      "wc": 106,
+      "rc": 131,
+      "rbc": 152,
+      "pc": 65,
+      "pcc": 4,
+      "ba": 4,
+      "htn": 2,
+      "dm": 2,
+      "cad": 2,
+      "appet": 1,
+      "pe": 1,
+      "ane": 1
+    },
+    "numeric_stats": {
+      "age": {
+        "min": 2.0,
+        "median": 55.0,
+        "mean": 51.483,
+        "max": 90.0,
+        "ckd_median": 59.0,
+        "notckd_median": 46.0
+      },
+      "bp": {
+        "min": 50.0,
+        "median": 80.0,
+        "mean": 76.469,
+        "max": 180.0,
+        "ckd_median": 80.0,
+        "notckd_median": 70.0
+      },
+      "sg": {
+        "min": 1.005,
+        "median": 1.02,
+        "mean": 1.017,
+        "max": 1.025,
+        "ckd_median": 1.015,
+        "notckd_median": 1.02
+      },
+      "al": {
+        "min": 0.0,
+        "median": 0.0,
+        "mean": 1.017,
+        "max": 5.0,
+        "ckd_median": 2.0,
+        "notckd_median": 0.0
+      },
+      "su": {
+        "min": 0.0,
+        "median": 0.0,
+        "mean": 0.45,
+        "max": 5.0,
+        "ckd_median": 0.0,
+        "notckd_median": 0.0
+      },
+      "bgr": {
+        "min": 22.0,
+        "median": 121.0,
+        "mean": 148.037,
+        "max": 490.0,
+        "ckd_median": 143.5,
+        "notckd_median": 107.5
+      },
+      "bu": {
+        "min": 1.5,
+        "median": 42.0,
+        "mean": 57.426,
+        "max": 391.0,
+        "ckd_median": 53.0,
+        "notckd_median": 33.0
+      },
+      "sc": {
+        "min": 0.4,
+        "median": 1.3,
+        "mean": 3.072,
+        "max": 76.0,
+        "ckd_median": 2.25,
+        "notckd_median": 0.9
+      },
+      "sod": {
+        "min": 4.5,
+        "median": 138.0,
+        "mean": 137.529,
+        "max": 163.0,
+        "ckd_median": 136.0,
+        "notckd_median": 141.0
+      },
+      "pot": {
+        "min": 2.5,
+        "median": 4.4,
+        "mean": 4.627,
+        "max": 47.0,
+        "ckd_median": 4.3,
+        "notckd_median": 4.5
+      },
+      "hemo": {
+        "min": 3.1,
+        "median": 12.65,
+        "mean": 12.526,
+        "max": 17.8,
+        "ckd_median": 10.9,
+        "notckd_median": 15.0
+      },
+      "pcv": {
+        "min": 9.0,
+        "median": 40.0,
+        "mean": 38.884,
+        "max": 54.0,
+        "ckd_median": 33.0,
+        "notckd_median": 46.0
+      },
+      "wc": {
+        "min": 2200.0,
+        "median": 8000.0,
+        "mean": 8406.122,
+        "max": 26400.0,
+        "ckd_median": 8800.0,
+        "notckd_median": 7500.0
+      },
+      "rc": {
+        "min": 2.1,
+        "median": 4.8,
+        "mean": 4.707,
+        "max": 8.0,
+        "ckd_median": 3.9,
+        "notckd_median": 5.3
+      }
+    },
+    "categorical_modes": {
+      "rbc": "normal",
+      "pc": "normal",
+      "pcc": "notpresent",
+      "ba": "notpresent",
+      "htn": "no",
+      "dm": "no",
+      "cad": "no",
+      "appet": "good",
+      "pe": "no",
+      "ane": "no"
+    },
+    "categorical_notckd_modes": {
+      "rbc": "normal",
+      "pc": "normal",
+      "pcc": "notpresent",
+      "ba": "notpresent",
+      "htn": "no",
+      "dm": "no",
+      "cad": "no",
+      "appet": "good",
+      "pe": "no",
+      "ane": "no"
+    },
+    "categorical_ckd_modes": {
+      "rbc": "normal",
+      "pc": "normal",
+      "pcc": "notpresent",
+      "ba": "notpresent",
+      "htn": "yes",
+      "dm": "yes",
+      "cad": "no",
+      "appet": "good",
+      "pe": "no",
+      "ane": "no"
+    },
+    "categorical_options": {
+      "rbc": [
+        "abnormal",
+        "normal"
+      ],
+      "pc": [
+        "abnormal",
+        "normal"
+      ],
+      "pcc": [
+        "notpresent",
+        "present"
+      ],
+      "ba": [
+        "notpresent",
+        "present"
+      ],
+      "htn": [
+        "no",
+        "yes"
+      ],
+      "dm": [
+        "no",
+        "yes"
+      ],
+      "cad": [
+        "no",
+        "yes"
+      ],
+      "appet": [
+        "good",
+        "poor"
+      ],
+      "pe": [
+        "no",
+        "yes"
+      ],
+      "ane": [
+        "no",
+        "yes"
+      ]
+    }
+  }
+}
