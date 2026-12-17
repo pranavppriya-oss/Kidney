@@ -1,8 +1,10 @@
-# Virtual environments
+# Virtual environments & environment variables
 .venv/
 venv/
 env/
 ENV/
+.env
+.env.*
 
 # Python caches & build artifacts
 __pycache__/
