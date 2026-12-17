@@ -19,8 +19,13 @@ Thumbs.db
 .vscode/
 .idea/
 
-# Logs
+# Logs & temporary files
 *.log
+*.tmp
+*.bak
+*.swp
+*~
+.cache/
 
 # Keep trained model artifacts and dataset tracked for Streamlit Community Cloud deployment:
 # !models/

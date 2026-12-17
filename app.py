@@ -137,112 +137,112 @@ def inject_custom_css() -> None:
     st.markdown(
         """<style>
 .block-container {
-    padding-top: 1.6rem;
-    padding-bottom: 2rem;
-    max-width: 1220px;
+  padding-top: 1.6rem;
+  padding-bottom: 2rem;
+  max-width: 1220px;
 }
 .header-wrap {
-    display: flex;
-    align-items: center;
-    gap: 0.9rem;
-    margin-bottom: 0.35rem;
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  margin-bottom: 0.35rem;
 }
 .header-title {
-    font-size: 1.7rem;
-    font-weight: 700;
-    color: #0F172A;
-    line-height: 1.2;
-    margin: 0;
-    letter-spacing: -0.02em;
+  font-size: 1.7rem;
+  font-weight: 700;
+  color: #0F172A;
+  line-height: 1.2;
+  margin: 0;
+  letter-spacing: -0.02em;
 }
 .header-subtitle {
-    font-size: 0.95rem;
-    color: #475569;
-    margin: 0.15rem 0 0 0;
+  font-size: 0.95rem;
+  color: #475569;
+  margin: 0.15rem 0 0 0;
 }
 .section-kicker {
-    font-size: 0.78rem;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.06em;
-    color: #0F766E;
-    margin-bottom: 0.4rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #0F766E;
+  margin-bottom: 0.4rem;
 }
 .risk-banner {
-    border-radius: 0.6rem;
-    padding: 1rem 1.1rem;
-    border: 1px solid;
-    margin-bottom: 0.9rem;
+  border-radius: 0.6rem;
+  padding: 1rem 1.1rem;
+  border: 1px solid;
+  margin-bottom: 0.9rem;
 }
 .risk-banner-high {
-    background-color: #FEF2F2;
-    border-color: #FECACA;
-    color: #991B1B;
+  background-color: #FEF2F2;
+  border-color: #FECACA;
+  color: #991B1B;
 }
 .risk-banner-low {
-    background-color: #ECFDF5;
-    border-color: #A7F3D0;
-    color: #065F46;
+  background-color: #ECFDF5;
+  border-color: #A7F3D0;
+  color: #065F46;
 }
 .risk-label {
-    font-size: 0.75rem;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.06em;
-    opacity: 0.85;
-    margin-bottom: 0.2rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  opacity: 0.85;
+  margin-bottom: 0.2rem;
 }
 .risk-value {
-    font-size: 1.4rem;
-    font-weight: 700;
-    line-height: 1.25;
+  font-size: 1.4rem;
+  font-weight: 700;
+  line-height: 1.25;
 }
 .factor-row {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 0.48rem 0.65rem;
-    border-radius: 0.45rem;
-    background-color: #F8FAFC;
-    border: 1px solid #E2E8F0;
-    margin-bottom: 0.4rem;
-    font-size: 0.87rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.48rem 0.65rem;
+  border-radius: 0.45rem;
+  background-color: #F8FAFC;
+  border: 1px solid #E2E8F0;
+  margin-bottom: 0.4rem;
+  font-size: 0.87rem;
 }
 .factor-name {
-    font-weight: 600;
-    color: #0F172A;
+  font-weight: 600;
+  color: #0F172A;
 }
 .factor-meta {
-    color: #475569;
-    font-size: 0.8rem;
+  color: #475569;
+  font-size: 0.8rem;
 }
 .pill-risk {
-    font-size: 0.74rem;
-    font-weight: 600;
-    padding: 0.16rem 0.5rem;
-    border-radius: 999px;
-    background-color: #FEE2E2;
-    color: #991B1B;
-    white-space: nowrap;
+  font-size: 0.74rem;
+  font-weight: 600;
+  padding: 0.16rem 0.5rem;
+  border-radius: 999px;
+  background-color: #FEE2E2;
+  color: #991B1B;
+  white-space: nowrap;
 }
 .pill-safe {
-    font-size: 0.74rem;
-    font-weight: 600;
-    padding: 0.16rem 0.5rem;
-    border-radius: 999px;
-    background-color: #D1FAE5;
-    color: #065F46;
-    white-space: nowrap;
+  font-size: 0.74rem;
+  font-weight: 600;
+  padding: 0.16rem 0.5rem;
+  border-radius: 999px;
+  background-color: #D1FAE5;
+  color: #065F46;
+  white-space: nowrap;
 }
 .disclaimer-box {
-    margin-top: 1.5rem;
-    padding: 0.85rem 1rem;
-    border-radius: 0.6rem;
-    background-color: #FFFFFF;
-    border: 1px solid #E2E8F0;
-    color: #475569;
-    font-size: 0.83rem;
-    line-height: 1.45;
+  margin-top: 1.5rem;
+  padding: 0.85rem 1rem;
+  border-radius: 0.6rem;
+  background-color: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  color: #475569;
+  font-size: 0.83rem;
+  line-height: 1.45;
 }
 </style>""",
         unsafe_allow_html=True,
@@ -253,13 +253,64 @@ def inject_custom_css() -> None:
 def load_artifacts() -> tuple[dict[str, Any], dict[str, Any]]:
     """Load the serialized scikit-learn pipeline and evaluation metrics."""
     if not PIPELINE_PATH.exists() or not METRICS_PATH.exists():
-        raise FileNotFoundError(
-            "Model artifacts are missing. Run `python train_model.py` to generate "
-            "`models/ckd_pipeline.pkl` and `models/metrics.json`."
-        )
+        import train_model
+
+        train_model.main()
     artifact = joblib.load(PIPELINE_PATH)
     metrics = json.loads(METRICS_PATH.read_text(encoding="utf-8"))
     return artifact, metrics
+
+
+@st.cache_data(show_spinner=False)
+def prepare_insights_tables(
+    metrics: dict[str, Any],
+    feature_labels: dict[str, str],
+) -> tuple[pd.DataFrame, pd.DataFrame, pd.DataFrame]:
+    """Build cached DataFrames for model comparison, feature importance, and cohort stats."""
+    best_model = metrics["best_model"]
+    perf_df = pd.DataFrame(
+        [
+            {
+                "Model": m["model"],
+                "Selected": "Best" if m["model"] == best_model else "",
+                "Accuracy": m["accuracy"],
+                "Precision": m["precision"],
+                "Recall": m["recall"],
+                "F1-Score": m["f1_score"],
+                "ROC-AUC": m["roc_auc"],
+                "CV F1 Mean": m["cv_f1_mean"],
+                "CV ROC-AUC": m["cv_roc_auc_mean"],
+            }
+            for m in metrics["models"]
+        ]
+    )
+
+    imp_items = sorted(
+        metrics["feature_importances"].items(),
+        key=lambda x: x[1],
+        reverse=True,
+    )[:10]
+    imp_df = pd.DataFrame(
+        [{"Feature": feature_labels.get(k, k), "Importance": v} for k, v in imp_items]
+    )
+
+    summary = metrics["dataset_summary"]
+    num_stats = summary["numeric_stats"]
+    missing_counts = summary["missing_counts"]
+    dataset_df = pd.DataFrame(
+        [
+            {
+                "Biomarker": feature_labels.get(feat, feat),
+                "CKD Median": stats["ckd_median"],
+                "Not-CKD Median": stats["notckd_median"],
+                "Cohort Min": stats["min"],
+                "Cohort Max": stats["max"],
+                "Missing Values": missing_counts.get(feat, 0),
+            }
+            for feat, stats in num_stats.items()
+        ]
+    )
+    return perf_df, imp_df, dataset_df
 
 
 def init_session_state() -> None:
@@ -765,7 +816,9 @@ def render_insights_tab(artifact: dict[str, Any], metrics: dict[str, Any]) -> No
     summary = metrics["dataset_summary"]
     split_info = metrics["split"]
     best_model = metrics["best_model"]
-    models_data = metrics["models"]
+    perf_df, imp_df, dataset_df = prepare_insights_tables(
+        metrics, artifact["feature_labels"]
+    )
 
     k1, k2, k3, k4 = st.columns(4)
     with k1:
@@ -795,23 +848,6 @@ def render_insights_tab(artifact: dict[str, Any], metrics: dict[str, Any]) -> No
     st.caption(
         f"Evaluated using stratified {split_info['train_rows']}/{split_info['test_rows']} train/test split "
         f"and {split_info['cv_folds']}-fold stratified cross-validation."
-    )
-
-    perf_df = pd.DataFrame(
-        [
-            {
-                "Model": m["model"],
-                "Selected": "Best" if m["model"] == best_model else "",
-                "Accuracy": m["accuracy"],
-                "Precision": m["precision"],
-                "Recall": m["recall"],
-                "F1-Score": m["f1_score"],
-                "ROC-AUC": m["roc_auc"],
-                "CV F1 Mean": m["cv_f1_mean"],
-                "CV ROC-AUC": m["cv_roc_auc_mean"],
-            }
-            for m in models_data
-        ]
     )
 
     st.dataframe(
@@ -872,21 +908,6 @@ def render_insights_tab(artifact: dict[str, Any], metrics: dict[str, Any]) -> No
     with c_right:
         with st.container(border=True):
             st.markdown(f"##### Top Global Feature Importances ({best_model})")
-            feature_labels = artifact["feature_labels"]
-            imp_items = sorted(
-                metrics["feature_importances"].items(),
-                key=lambda x: x[1],
-                reverse=True,
-            )[:10]
-            imp_df = pd.DataFrame(
-                [
-                    {
-                        "Feature": feature_labels.get(k, k),
-                        "Importance": v,
-                    }
-                    for k, v in imp_items
-                ]
-            )
             imp_chart = (
                 alt.Chart(imp_df)
                 .mark_bar(cornerRadiusEnd=4, color="#0F766E")
@@ -903,23 +924,7 @@ def render_insights_tab(artifact: dict[str, Any], metrics: dict[str, Any]) -> No
             st.altair_chart(imp_chart, width="stretch")
 
     st.markdown("#### Dataset Clinical Profile & Missingness Summary")
-    feature_labels = artifact["feature_labels"]
-    num_stats = summary["numeric_stats"]
-    missing_counts = summary["missing_counts"]
-
-    dataset_rows = []
-    for feat, stats in num_stats.items():
-        dataset_rows.append(
-            {
-                "Biomarker": feature_labels.get(feat, feat),
-                "CKD Median": stats["ckd_median"],
-                "Not-CKD Median": stats["notckd_median"],
-                "Cohort Min": stats["min"],
-                "Cohort Max": stats["max"],
-                "Missing Values": missing_counts.get(feat, 0),
-            }
-        )
-    st.dataframe(pd.DataFrame(dataset_rows), width="stretch", hide_index=True)
+    st.dataframe(dataset_df, width="stretch", hide_index=True)
 
 
 def main() -> None:
@@ -929,7 +934,7 @@ def main() -> None:
 
     try:
         artifact, metrics = load_artifacts()
-    except FileNotFoundError as exc:
+    except (FileNotFoundError, ValueError) as exc:
         st.error(str(exc))
         st.stop()
 
